@@ -42,7 +42,7 @@ runs:
         script: |
           set -euo pipefail
 
-          REPO="https://github.com/jason52388/YalamanBaby.git"
+          REPO="https://github.com/JasonServers/YalamanBaby.git"
           DIR="${{ inputs.vps_path }}"
 
           # Ensure a clean clone exists at DIR. If it's missing or isn't a git
